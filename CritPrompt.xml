@@ -28,7 +28,33 @@
 
 
 
+
 <!--Nuevo Episodio-->
+<item>
+<title>51. Que es la IA Agentica? </title>
+<description>El Auge de la IA Agéntica: Arquitectura, Rendimiento y el Reto Empresarial 🤖⚡📊
+​¡La automatización ya no sigue guiones rígidos: ahora orquesta, razona y corrige sobre la marcha! En este episodio de Criterio Prompt, desglosamos la infografía sobre El Auge de la IA Agéntica, analizando cómo los sistemas autónomos escalan la productividad operativa y qué obstáculos frenan su adopción real en las empresas.  
+​Los puntos clave de este capítulo:
+​Arquitectura y Flujo Agéntico: Orquestación multicapa (interfaz UI/UX, gestión de flujo y colaboración multi-agente), módulo cognitivo con razonamiento dinámico, descomposición de tareas y auto-reflexión (ReAct), más integración vía Model Context Protocol (MCP) con estándares abiertos hacia modelos, APIs y bases de datos.
+​Rendimiento Cuantitativo: Liderazgo en ganancias de productividad en Tecnología (45%), Finanzas (42%) y Salud (38%). Frente a la IA tradicional, la IA agéntica reduce el tiempo promedio de tarea un 34.2% (de 18.7 a 12.3 min), eleva la precisión un 7.7% (de 86.5% a 94.2%) y mejora la eficiencia de recursos un 13.6% (de 65.3% a 78.9%).
+​Principales Barreras: Privacidad de datos (78% de las organizaciones) y rigidez en sistemas heredados (62%) como los grandes frenos para escalar.  
+​¡Un episodio clave para entender cómo se construye y mide el salto hacia la automatización autónoma!</description>
+
+<link>https://criterio-prompt-rss3.pages.dev</link>
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1rrBYcHc-T_Qu2Us8re7p6k1vWIz8ARmt" length="11986560" type="audio/mp4"/>
+
+<guid>criterio-prompt-51</guid>
+
+<pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+
+<itunes:episode>51</itunes:episode>
+
+<itunes:duration>0:16:22</itunes:duration>
+
+<itunes:summary>​¡La IA agéntica pone a prueba la operación real! 🚨 En este episodio analizamos la infografía del Episodio 51 sobre El Auge de la IA Agéntica. Revisamos su arquitectura de orquestación multicapa, auto-reflexión (ReAct) y conexión vía MCP, junto a métricas contundentes: 34.2% menos tiempo por tarea, 94.2% de precisión y liderazgos de productividad en Tecnología (45%), Finanzas (42%) y Salud (38%), frente a frenos críticos como la privacidad de datos (78%) y sistemas heredados (62%).</itunes:summary>
+
+
+</item>
 <item>
 <title>50.El Costo de la Carne: Costumbre vs. Planeta</title>
 <description>​¡En la balanza de la alimentación moderna, la proteína animal y el impacto ecológico se enfrentan cara a cara! En este episodio de Criterio Prompt, analizamos la infografía sobre El Costo de la Carne, explorando por un lado su inigualable valor nutricional y biológico, y por el otro el alarmante costo ambiental que deja en nuestro planeta. Descubre por qué la demanda mundial crecerá un 20% para 2050 y cuáles son las alternativas de la ganadería sostenible.  
